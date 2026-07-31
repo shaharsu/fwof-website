@@ -410,6 +410,31 @@ a {
   }
 }
 
+.organizer-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.organizer-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.9rem;
+  color: rgba(255,255,255,.85);
+}
+
+.organizer-item__photo {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top center;
+  border: 2px solid rgba(255,255,255,.3);
+  flex-shrink: 0;
+}
+
 /* ============================================================
    Registration banner
    ============================================================ */
