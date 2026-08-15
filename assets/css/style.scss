@@ -651,6 +651,22 @@ a {
   }
 }
 
+.schedule-item__speaker-link {
+  color: var(--color-text);
+  text-decoration: none;
+
+  &:hover {
+    color: var(--color-primary);
+    text-decoration: underline;
+  }
+}
+
+.schedule-item__affil {
+  font-size: 0.875rem;
+  color: var(--color-muted);
+  font-weight: 400;
+}
+
 .parallel-events {
   display: grid;
   grid-template-columns: 1fr 1fr;

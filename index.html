@@ -11,9 +11,9 @@ description: "A regional workshop on disordered protein structure and function. 
   <div class="nav__inner">
     <div class="nav__brand"><span>FwoF</span> 2026</div>
     <ul class="nav__links">
+      <li><a href="{{ '/program.html' | relative_url }}"><strong>Program</strong></a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#speakers">Speakers</a></li>
-      <li><a href="#schedule">Schedule</a></li>
       <li><a href="#logistics">Logistics</a></li>
       <li><a href="#register">Register</a></li>
     </ul>
@@ -56,7 +56,7 @@ description: "A regional workshop on disordered protein structure and function. 
            target="_blank" rel="noopener" class="btn btn--register">
           Register Now &rarr;
         </a>
-        <a href="#schedule" class="btn btn--outline">View Schedule</a>
+        <a href="{{ '/program.html' | relative_url }}" class="btn btn--outline">View Program</a>
       </div>
     </div>
     <div class="hero__logo">
@@ -244,95 +244,6 @@ description: "A regional workshop on disordered protein structure and function. 
 </section>
 
 <!-- ============================================================
-     Schedule
-     ============================================================ -->
-<section class="section section--alt" id="schedule">
-  <div class="container">
-    <div class="section-header">
-      <div class="section-header__eyebrow">Program</div>
-      <h2 class="section-header__title">Tentative Schedule</h2>
-      <p class="section-header__lead">
-        Two days of talks, discussions, and networking. Food is provided for Thursday dinner,
-        Friday breakfast, and Friday lunch.
-      </p>
-      <p class="section-header__lead" style="margin-top:.5rem; font-size:.85rem;">
-        Tentative — a final schedule will be posted next week.
-      </p>
-    </div>
-
-    <div class="schedule-tabs">
-      <button class="tab-btn active" onclick="switchTab(event, 'thu')">
-        Thursday, September 17
-      </button>
-      <button class="tab-btn" onclick="switchTab(event, 'fri')">
-        Friday, September 18
-      </button>
-    </div>
-
-    <div id="thu" class="tab-panel active">
-      <div class="schedule-venue">📍 Syracuse University, Hall of Languages 500</div>
-      <ul class="schedule-list">
-        <li class="schedule-item">
-          <span class="schedule-item__time">1:30 – 5:00 pm</span>
-          <span class="schedule-item__event">
-            Invited Talks
-            <span class="note">Afternoon scientific program</span>
-          </span>
-        </li>
-        <li class="schedule-item">
-          <span class="schedule-item__time">5:00 – 8:00 pm</span>
-          <span class="schedule-item__event">
-            Dinner &amp; Poster Session
-            <span class="note">Covered — dinner and evening poster session at the Life Science Complex Atrium; poster titles collected at registration</span>
-          </span>
-        </li>
-      </ul>
-    </div>
-
-    <div id="fri" class="tab-panel">
-      <div class="schedule-venue">📍 Craftsman Inn, Syracuse</div>
-      <ul class="schedule-list">
-        <li class="schedule-item">
-          <span class="schedule-item__time">8:00 – 9:50 am</span>
-          <span class="schedule-item__event">
-            PI Working Breakfast
-            <span class="note">Covered — Research center discussions &amp; grant planning</span>
-          </span>
-        </li>
-        <li class="schedule-item">
-          <span class="schedule-item__time">9:00 am</span>
-          <span class="schedule-item__event">
-            Breakfast
-            <span class="note">Covered — fuel up for a full day of science</span>
-          </span>
-        </li>
-        <li class="schedule-item">
-          <span class="schedule-item__time">9:50 am – 12:45 pm</span>
-          <span class="schedule-item__event">
-            Invited Talks
-            <span class="note">Morning scientific program</span>
-          </span>
-        </li>
-        <li class="schedule-item">
-          <span class="schedule-item__time">12:45 – 1:45 pm</span>
-          <span class="schedule-item__event">
-            Lunch
-            <span class="note">Covered lunch</span>
-          </span>
-        </li>
-        <li class="schedule-item">
-          <span class="schedule-item__time">1:45 – 2:45 pm</span>
-          <span class="schedule-item__event">
-            Trainee-Led Talk Session
-            <span class="note">Short talks by graduate students and postdocs</span>
-          </span>
-        </li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
      Logistics
      ============================================================ -->
 <section class="section" id="logistics">
@@ -430,15 +341,3 @@ description: "A regional workshop on disordered protein structure and function. 
     </p>
   </div>
 </footer>
-
-<!-- ============================================================
-     Minimal JS for schedule tabs
-     ============================================================ -->
-<script>
-function switchTab(e, id) {
-  document.querySelectorAll('.tab-btn').forEach(function(b) { b.classList.remove('active'); });
-  document.querySelectorAll('.tab-panel').forEach(function(p) { p.classList.remove('active'); });
-  e.currentTarget.classList.add('active');
-  document.getElementById(id).classList.add('active');
-}
-</script>
