@@ -1,7 +1,7 @@
 title: "Function without Form"
 description: "Northeast Regional Disordered Proteins Workshop — Syracuse, NY | September 17–18, 2026"
-baseurl: "/fwof-website"
-url: "https://shaharsu.github.io"
+baseurl: ""
+url: "https://fwof.science"
 
 # Build settings
 theme: null
